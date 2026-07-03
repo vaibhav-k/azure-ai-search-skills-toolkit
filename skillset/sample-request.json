@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "recordId": "1",
+      "data": {
+        "blobUrl": "https://<storage-account>.blob.core.windows.net/<container>/<document>.pdf"
+      }
+    }
+  ]
+}
