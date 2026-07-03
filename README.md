@@ -87,14 +87,10 @@ azure-ai-search-custom-skill/
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/azure-ai-search-custom-skill.git
-
+git clone https://github.com/vaibhav-k/azure-ai-search-custom-skill.git
 cd azure-ai-search-custom-skill
-
 python -m venv .venv
-
 source .venv/bin/activate
-
 pip install -r requirements.txt
 ```
 
